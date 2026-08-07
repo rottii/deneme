@@ -1,0 +1,8 @@
+Soru:
+Bir dik üçgenin dik kenarlarının uzunlukları 6 cm ve 8 cm'dir. Bu üçgenin hipotenüsünün uzunluğu kaç cm'dir?
+
+Çözüm:
+Pisagor teoremi (a² + b² = c²) kullanılarak:
+6² + 8² = c²
+36 + 64 = 100 = c²
+c = 10 cm olarak bulunur.
